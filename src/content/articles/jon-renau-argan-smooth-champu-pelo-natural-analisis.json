@@ -1,0 +1,217 @@
+{
+  "id": 97,
+  "slug": "jon-renau-argan-smooth-champu-pelo-natural-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mantenimiento-soportes-accesorios",
+  "title": "Jon Renau Argan Smooth Luxury Shampoo (Pelo Humano): Análisis",
+  "metaDescription": "Análisis del champú con aceite de argán de Jon Renau para pelucas y toppers de cabello humano Remy: hidratación sin apelmazar nudos.",
+  "primaryKeyword": "jon renau argan smooth analisis",
+  "secondaryKeywords": [
+    "jon renau argan smooth analisis amazon",
+    "jon renau argan smooth analisis opiniones",
+    "jon renau argan smooth analisis calidad precio",
+    "jon renau argan smooth shampoo comprar"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en jon renau argan smooth analisis con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Jon Renau Argan Smooth Shampoo",
+    "Silicon Mix Bambú",
+    "Jon Renau Argan Treatment Mist"
+  ],
+  "hairSpecBadge": {
+    "category": "Lavado Cabello Natural",
+    "material": "Cabello Humano 100% Remy y Virgen",
+    "capBase": "Seguro para encaje HD, seda y monofilamento",
+    "idealProfile": "Pelucas naturales, toppers y extensiones Remy"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1614,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Jon Renau Argan Smooth Luxury Shampoo es un champú sin sulfatos formulado específicamente para limpiar pelucas, toppers y extensiones de cabello humano Remy sin resecar la cutícula ni debilitar el anudado del encaje. A diferencia de muchos champús comerciales para cuero cabelludo vivo, no contiene detergentes agresivos ni siliconas pesadas que apelmazan las raíces. Es ideal si buscas conservar el brillo, la caída ligera y la suavidad de una pieza natural de gama media o alta.",
+  "comparisonTable": {
+    "caption": "Comparativa de champús y tratamientos para pelucas de cabello humano Remy",
+    "headers": [
+      "Producto",
+      "Función principal",
+      "Libre de sulfatos",
+      "Comportamiento en encaje",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Jon Renau Argan Smooth Shampoo",
+        "Limpieza suave hidratante",
+        "Sí (fórmula sin sulfatos/parabenos)",
+        "Muy seguro, no resbala los nudos",
+        "24 – 34 €/$ (250 ml)"
+      ],
+      [
+        "Silicon Mix Bambú Tratamiento",
+        "Mascarilla ultra-reparadora",
+        "N/A (tratamiento intensivo)",
+        "Solo de medios a puntas (nunca raíz)",
+        "10 – 18 €/$"
+      ],
+      [
+        "Jon Renau Argan Treatment Mist",
+        "Aceite ligero en bruma sin aclarado",
+        "Sí",
+        "Evitar nudos; usar solo en puntas",
+        "22 – 32 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jon Renau Argan Smooth Luxury Shampoo (250 ml / 8.5 oz)",
+      "badge": "Mejor Champú Específico",
+      "bestFor": "Pelucas de cabello humano Remy, toppers de base de seda y piezas con encaje atado a mano",
+      "priceRange": "24 – 34 €/$",
+      "keySpecs": [
+        "Contenido: 250 ml (8.5 fl oz) en formato concentrado",
+        "Enriquecido con aceite de argán marroquí y libre de sulfatos agresivos (SLS/SLES)",
+        "pH equilibrado para no levantar las escamas de la cutícula procesada",
+        "Apto para cabello humano natural, teñido o con mechas"
+      ],
+      "pros": [
+        "Limpia el sebo y restos de laca sin dejar el pelo chirriante ni enredado",
+        "No deja película grasa que afloje los nudos en bases de monofilamento o seda",
+        "Cunde muchísimo: basta una moneda pequeña diluida en agua tibia"
+      ],
+      "cons": [
+        "Precio superior al de un champú sin sulfatos de supermercado",
+        "En pelucas muy secas o rubias #613 necesita combinarse con mascarilla en puntas"
+      ],
+      "analysis": "Muchos compradores se preguntan por qué invertir en un champú específico como el Jon Renau Argan Smooth cuando ya tienen champú sin sulfatos en la ducha. La respuesta está en la biología de la peluca: el cabello cortado de una peluca o topper ya no recibe sebo natural del folículo, pero el gorro de encaje o monofilamento sí acumula sudor, maquillaje y aceites del cuero cabelludo. Un champú doméstico hidratante suele llevar aceites pesados o acondicionadores catiónicos que se depositan sobre los nudos atados a mano, haciendo que se deshagan y la peluca pierda pelo prematuramente. Por el contrario, un champú purificante de supermercado arrastra la poca hidratación del pelo procesado y lo deja áspero. Jon Renau Argan Smooth resuelve esa balanza con tensioactivos muy suaves y argán refinado: limpia la base con seguridad mientras mantiene la fibra dócil al desenredar.",
+      "queryES": "Jon Renau Argan Smooth Luxury Shampoo",
+      "queryUS": "Jon Renau Argan Smooth Luxury Shampoo 8.5 oz"
+    },
+    {
+      "name": "Silicon Mix Bambú Tratamiento Nutritivo",
+      "badge": "Complemento Reparador Puntas",
+      "bestFor": "Devolver elasticidad a pelucas de cabello humano resecas o rubias muy procesadas",
+      "priceRange": "10 – 18 €/$",
+      "keySpecs": [
+        "Mascarilla profunda con extracto natural de bambú y siliconas cosméticas",
+        "Suaviza cutículas abiertas por tintes, planchas y lavados",
+        "Tiempo de actuación de 3 a 5 minutos en agua tibia",
+        "Formato tarro económico de gran duración"
+      ],
+      "pros": [
+        "Revive melenas humanas que empezaban a encresparse en la nuca",
+        "Precio muy accesible en Amazon",
+        "Desenredado instantáneo bajo el agua"
+      ],
+      "cons": [
+        "PROHIBIDO aplicarlo en la raíz o sobre el encaje (deshace los nudos)",
+        "Aroma clásico muy intenso que permanece varios días"
+      ],
+      "analysis": "Silicon Mix Bambú no sustituye al champú Jon Renau Argan Smooth, sino que actúa como su pareja perfecta en la fase de acondicionamiento profundo. Mientras Jon Renau limpia con delicadeza todo el gorro y la melena superior, Silicon Mix se aplica exclusivamente de la altura de la oreja hacia las puntas cada tres o cuatro lavados para sellar la fibra y facilitar el cepillado. Mantenerlo estrictamente lejos de los nudos del frontal y la coronilla te garantiza lo mejor de ambos mundos: base firme y puntas sedosas.",
+      "queryES": "Silicon Mix Bambu tratamiento capilar",
+      "queryUS": "Silicon Mix Bambu hair treatment"
+    },
+    {
+      "name": "Jon Renau Argan Smooth Treatment Mist",
+      "badge": "Acabado Ligero Diario",
+      "bestFor": "Controlar el frizz diario y proteger puntas antes de pasar la plancha",
+      "priceRange": "22 – 32 €/$",
+      "keySpecs": [
+        "Spray ligero de aceite de argán en bruma fina (sin peso)",
+        "Aporta brillo natural y suavidad entre lavados",
+        "Ayuda a desenredar melenas humanas largas sin mojarlas",
+        "Botella de 100 ml / 200 ml con dosificador"
+      ],
+      "pros": [
+        "No apelmaza ni divide el pelo en mechones grasientos",
+        "Ideal para llevar en el bolso en días húmedos",
+        "Muy rendidor en pelucas y toppers de longitud media"
+      ],
+      "cons": [
+        "No repara puntas abiertas que ya necesitan tijera",
+        "Coste elevado por mililitro en comparación con sérums comerciales"
+      ],
+      "analysis": "El Treatment Mist de la misma línea Argan Smooth completa la rutina cuando la peluca ya está seca y peinada. A diferencia de los aceites puros en gotas —donde es facilísimo pasarse y dejar una peluca de densidad 130 % con aspecto sucio—, este formato en bruma reparte microgotas uniformes sobre las puntas. Es especialmente recomendable en toppers de base de seda y pelucas Remy en climas secos.",
+      "queryES": "Jon Renau Argan Smooth Treatment Mist",
+      "queryUS": "Jon Renau Argan Smooth Treatment Mist"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué una peluca de pelo humano necesita un champú distinto al de tu ducha",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el cabello de una peluca Remy sea biológicamente humano, su situación química y estructural es muy diferente al pelo que crece en tu cabeza. El pelo vivo recibe nutrición lipídica continua del cuero cabelludo y está anclado en un folículo cerrado. El pelo de una peluca o topper ha pasado procesos de higienización, desinfección y, casi siempre, ajuste de color, además de estar sujeto mediante nudos manuales sobre una malla fina.",
+        "Los champús convencionales de supermercado suelen incluir sulfatos fuertes (Sodium Laureth Sulfate) que abren la cutícula y resecan las puntas en tres lavados, o fórmulas '2 en 1' cargadas de ceras que se acumulan en el encaje frontal. Jon Renau Argan Smooth está calibrado para limpiar sudor, polvo y restos de fijadores sin desnudar el cabello ni lubricar en exceso el nudo."
+      ]
+    },
+    {
+      "heading": "Análisis de ingredientes, aroma y sensación tras el primer lavado",
+      "level": 2,
+      "paragraphs": [
+        "La textura del champú es densa, perlada y concentrada, con un aroma limpio y suave que desaparece casi por completo al secar la pieza. Hace poca espuma en comparación con detergentes agresivos, lo cual es exactamente lo que se busca en un producto sin sulfatos: menos fricción mecánica al aclarar.",
+        "Desde el primer uso, al aclarar con agua tibia en dirección de raíz a puntas, se percibe que los mechones no quedan apelotonados ni ásperos. El cabello mantiene su caída suelta natural y se desenreda con mucha menos pérdida de hebras en el cepillo."
+      ],
+      "callout": {
+        "label": "Regla de Dilución para Pelucas y Toppers",
+        "text": "Nunca apliques el champú directamente del bote sobre la coronilla de una peluca atada a mano. Mezcla una pequeña cantidad (del tamaño de una avellana) en un bol con dos litros de agua tibia, sumerge la peluca suavemente y mueve el agua con las manos sin frotar."
+      }
+    },
+    {
+      "heading": "Protocolo correcto de lavado para no aflojar nudos ni enredar medios",
+      "level": 2,
+      "paragraphs": [
+        "Antes de mojar la peluca o topper, desenrédala siempre en seco de puntas a raíz con un peine de púas anchas. Llena un lavabo limpio o bol con agua tibia (nunca caliente, para no hinchar el encaje ni dañar adhesivos residuales) y disuelve una cucharadita de Jon Renau Argan Smooth.",
+        "Sumerge la pieza y presiona suavemente el gorro contra el agua para limpiar la malla interna donde apoya la frente y la nuca. Aclara bajo un chorro suave de agua tibia o fría siguiendo siempre la dirección vertical del cabello. Exprime el exceso de agua envolviendo la pieza en una toalla de microfibra sin retorcerla jamás."
+      ]
+    },
+    {
+      "heading": "Cuándo te compensa este champú y qué casos requieren otro cuidado",
+      "level": 2,
+      "paragraphs": [
+        "Compensa claramente si tienes una peluca de cabello humano de más de 150 euros o un topper de base de seda/monofilamento (como UniWigs o Jon Renau) que quieres conservar impecable durante más de un año. El coste de 25–30 euros de la botella se diluye en veinte o treinta lavados, es decir, casi un año entero de mantenimiento.",
+        "Por el contrario, no lo compres para pelucas sintéticas (ni siquiera termorresistentes HD): los aceites naturales como el argán no penetran el polímero plástico y solo dejan una película opaca en la fibra. Para pelucas sintéticas usa siempre Jon Renau Fiber Love o un champú específico sintético."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo montar un kit de lavado completo para cabello humano Remy",
+    "paragraphs": [
+      "Un buen champú sin sulfatos como Jon Renau Argan Smooth es el 50 % del mantenimiento de una peluca natural; el otro 50 % es la hidratación controlada y el secado. Combínalo con un acondicionador o mascarilla nutritiva aplicada estrictamente de la altura de la barbilla hacia las puntas durante tres minutos.",
+      "Para el secado, evita el uso sistemático del secador a máxima potencia. Deja secar la peluca al aire sobre una cabeza de lona de tu talla exacta (o media pulgada menor) y utiliza herramientas térmicas con protector solo para dar el toque final de peinado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve Jon Renau Argan Smooth para pelucas sintéticas?",
+      "answer": "No. Aunque no las derrite, los aceites de argán y agentes nutritivos pensados para queratina humana se quedan pegados por fuera de la fibra sintética, quitándole soltura y atrayendo polvo. Úsalo únicamente en cabello humano 100 %."
+    },
+    {
+      "question": "¿Puedo usarlo en extensiones de clip o adhesivas tape-in?",
+      "answer": "En extensiones de clip de cabello humano funciona excelente. En extensiones adhesivas tape-in también es muy bueno para limpiar las puntas y medios, pero evita frotar en exceso sobre las bandas de pegamento y aclara muy bien para no dejar residuo hidratante sobre la cinta."
+    },
+    {
+      "question": "¿Cada cuántos usos debo lavar mi peluca natural con este champú?",
+      "answer": "Lo ideal es lavarla cada 10 a 14 puestas si la usas con gorro de protección o tienes cuero cabelludo normal, o cada 7–8 puestas en verano si sudas más o aplicas productos de fijación en el frontal."
+    },
+    {
+      "question": "¿Contiene sulfatos o parabenos que arrastren el tinte?",
+      "answer": "No, su fórmula es libre de sulfatos agresivos y parabenos, por lo que respeta los tonos teñidos, mechas balayage y rubios matizados de fábrica sin oxidar ni lavar el pigmento prematuramente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-soportes-cabezas-maniqui-pelucas",
+    "jon-renau-fiber-love-champu-pelucas-sinteticas-analisis",
+    "cada-cuantos-usos-lavar-peluca-cabello-humano-vs-sintetica",
+    "como-lavar-peluca-cabello-humano-remy-sin-enredos",
+    "por-que-no-poner-acondicionador-nudos-encaje-peluca"
+  ]
+}

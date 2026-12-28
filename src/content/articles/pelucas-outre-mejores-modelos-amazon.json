@@ -1,0 +1,254 @@
+{
+  "id": 201,
+  "slug": "pelucas-outre-mejores-modelos-amazon",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "pelucas-sinteticas-moda",
+  "title": "Pelucas Outre: Mejores Series (Melted Hairline, Neesha y Airtied)",
+  "metaDescription": "Radiografía del catálogo de Outre en Amazon: diferencias entre sus series más famosas y por qué lidera el mercado de fibra sintética realista.",
+  "primaryKeyword": "pelucas outre",
+  "secondaryKeywords": [
+    "pelucas outre amazon",
+    "pelucas outre opiniones",
+    "pelucas outre calidad precio",
+    "outre melted hairline comprar"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en pelucas outre con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Outre Melted Hairline",
+    "Outre Perfect Hairline 13x6",
+    "Outre Neesha 203",
+    "Outre Airtied Glueless"
+  ],
+  "hairSpecBadge": {
+    "category": "Pelucas Sintéticas de Moda",
+    "material": "Fibra Sintética HD Termorresistente (hasta 175–200 °C)",
+    "capBase": "Encaje HD Suizo 13x4 / 13x6 / Fully Hand-Tied",
+    "idealProfile": "Uso frecuente sin pegamento y cambios de look versátiles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "10 min de lectura",
+  "wordCount": 1982,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Outre domina el segmento de pelucas sintéticas realistas gracias a su encaje HD pre-depilado y su fibra mate de baja reflectancia. La serie Melted Hairline es la mejor opción todoterreno para uso diario con frontal natural; Perfect Hairline 13x6 destaca si buscas peinados con raya libre y semirecogidos; Airtied ofrece máxima transpiración al estar atada a mano y Neesha resulta imbatible por debajo de 45 euros para ocasiones puntuales.",
+  "comparisonTable": {
+    "caption": "Comparativa de las series principales de pelucas Outre disponibles en Amazon",
+    "headers": [
+      "Serie Outre",
+      "Tipo de encaje y base",
+      "Temperatura máxima",
+      "Rango de precio",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Melted Hairline",
+        "HD Transparent Lace (5\" parting + ear-to-ear)",
+        "175 °C (350 °F)",
+        "48 – 75 €/$",
+        "Principiantes y uso diario sin pegamento"
+      ],
+      [
+        "Perfect Hairline 13x6",
+        "13x6 HD Lace frontal completo",
+        "180 – 200 °C",
+        "58 – 85 €/$",
+        "Raya lateral, media coleta y trenzas frontales"
+      ],
+      [
+        "Airtied Glueless",
+        "Fully Hand-Tied + banda elástica ancha",
+        "175 °C (350 °F)",
+        "70 – 98 €/$",
+        "Climas cálidos, piel sensible y cero tensión"
+      ],
+      [
+        "Neesha (203 / 205)",
+        "Soft Swiss Lace 5\" en L o C (sin frontal completo)",
+        "175 – 200 °C",
+        "35 – 50 €/$",
+        "Presupuesto ajustado y volumen glam"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Outre Melted Hairline HD Lace Front (Ria / Kamilah)",
+      "badge": "Mejor Serie Todoterreno",
+      "bestFor": "Uso diario realista con nacimiento pre-depilado y mínima preparación",
+      "priceRange": "48 – 75 €/$",
+      "keySpecs": [
+        "Encaje HD transparente suave de oreja a oreja",
+        "Espacio de raya de 5 pulgadas (12,7 cm) pre-customizado",
+        "Fibra termorresistente hasta 175 °C con acabado mate",
+        "Banda elástica trasera pre-cosida para uso glueless"
+      ],
+      "pros": [
+        "No requiere arrancar pelos del frontal ni decolorar nudos",
+        "Los baby hairs integrados tienen densidad fina y manejable",
+        "Se funde con tonos de piel claros, medios y bronceados usando solo polvo compacto"
+      ],
+      "cons": [
+        "La raya solo permite movilidad en la zona central de 5 pulgadas",
+        "Las versiones muy largas (24-26 pulgadas) tienden a enredarse en la nuca tras 3 semanas"
+      ],
+      "analysis": "Melted Hairline es la colección que consolidó a Outre frente a la competencia asiática genérica. Su mayor acierto reside en la transición de densidad: los primeros milímetros del nacimiento incorporan hebras individuales más espaciadas que evitan el muro sólido artificial. Al incorporar una banda elástica ancha en la nuca, puedes llevarla sin adhesivo líquido durante jornadas de ocho horas sin que se desplace hacia atrás. La fibra imita el tacto de un cabello tratado con queratina (Yaki suave o sedoso según modelo) y no refleja flashes fotográficos. Si buscas tu primera peluca sintética con aspecto de salón en menos de diez minutos de colocación, modelos como Ria, Kamilah o Martine dentro de esta línea ofrecen la mejor relación entre realismo frontal y precio.",
+      "queryES": "Outre Melted Hairline peluca encaje HD",
+      "queryUS": "Outre Melted Hairline HD Lace Front Wig"
+    },
+    {
+      "name": "Outre Perfect Hairline 13x6 Faux Scalp",
+      "badge": "Más Versátil para Peinados",
+      "bestFor": "Quienes cambian la raya de lado o hacen semirecogidos altos",
+      "priceRange": "58 – 85 €/$",
+      "keySpecs": [
+        "Frontal 13x6 pulgadas (33 x 15 cm) totalmente ventilado a mano",
+        "Tecnología Faux Scalp que simula cuero cabelludo bajo la raya",
+        "Fibra resistente al calor hasta 200 °C",
+        "3 peinetas internas y correas regulables en nuca"
+      ],
+      "pros": [
+        "Permite raya en medio, lateral profundo o dos moñitos altos",
+        "Incluye forro interior efecto piel para no necesitar gorro de nylon debajo",
+        "Excelente retención del rizo incluso en días húmedos"
+      ],
+      "cons": [
+        "Requiere un ligero toque de gel fijador en las sienes para que el 13x6 quede plano",
+        "El área de encaje amplia exige mayor delicadeza al cepillar"
+      ],
+      "analysis": "Cuando una peluca convencional de raya fija se queda corta, la gama Perfect Hairline 13x6 de Outre amplía el lienzo de trabajo hasta 15 cm de profundidad. Esto significa que puedes trazar una raya diagonal profunda, hacer trenzas pegadas en la parte superior o recoger media melena sin que asomen las cortinas cosidas a máquina. La inclusión de un panel Faux Scalp en la coronilla ahorra el paso de maquillar la raya con corrector líquido cada mañana, aunque en pieles muy oscuras o muy claras conviene matizar ligeramente la línea con polvo traslúcido. Su fibra soporta planchas de cerámica a 170-180 °C para alisar raíces o redefinir puntas tras varios lavados.",
+      "queryES": "Outre Perfect Hairline 13x6 peluca",
+      "queryUS": "Outre Perfect Hairline 13x6 Faux Scalp Wig"
+    },
+    {
+      "name": "Outre Airtied Glueless Hand-Tied",
+      "badge": "Máxima Transpirabilidad",
+      "bestFor": "Climas cálidos, jornadas largas y cuero cabelludo sensible",
+      "priceRange": "70 – 98 €/$",
+      "keySpecs": [
+        "Construcción 100% atada a mano (Fully Hand-Tied) sin cortinas rígidas",
+        "Malla ultraligera y porosa en toda la bóveda craneal",
+        "Banda antideslizante de silicona y elástico ancho regulable",
+        "Peso reducido entre 145 y 175 g según longitud"
+      ],
+      "pros": [
+        "Cero volumen abultado en la coronilla; cae completamente plana",
+        "Circulación de aire muy superior a las pelucas con tramas cosidas",
+        "Se adapta a cabezas de 53 a 58 cm sin apretar las sienes"
+      ],
+      "cons": [
+        "Precio más elevado dentro del catálogo sintético de Outre",
+        "Menor variedad de colores fantasía o mechas balayage extremas"
+      ],
+      "analysis": "Airtied resuelve el problema principal de las pelucas sintéticas de bajo coste: el calor acumulado y el grosor excesivo en la parte trasera. Al sustituir las cortinas de máquina por un gorro de malla ventilada donde cada mechón se anuda manualmente, la pieza pesa hasta un 25% menos y se amolda al contorno craneal como un guante. Puedes pasar la mano por la nuca o hacer una coleta baja relajada sin notar escalones rígidos. Es la serie más recomendable si trabajas en exteriores, sufres sudoración o buscas comodidad cercana a una peluca médica pero con el presupuesto de una pieza sintética de moda.",
+      "queryES": "Outre Airtied peluca transpirable glueless",
+      "queryUS": "Outre Airtied Glueless Hand Tied Wig"
+    },
+    {
+      "name": "Outre Neesha Soft & Natural (203 / 205)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Eventos, salidas nocturnas o primer contacto con pelucas largas",
+      "priceRange": "35 – 50 €/$",
+      "keySpecs": [
+        "Encaje Swiss Lace suave de 5 pulgadas con raya fija",
+        "Fibra texturizada de alto volumen y capas marcadas",
+        "Resistencia térmica de 175 °C",
+        "Densidad 150-160% con movimiento en puntas"
+      ],
+      "pros": [
+        "Precio muy accesible manteniendo una fibra suave sin brillo plástico",
+        "Lista para sacar de la caja y poner en menos de 2 minutos",
+        "Capas escalonadas que favorecen rostros redondos y ovalados"
+      ],
+      "cons": [
+        "No tiene encaje de oreja a oreja, por lo que no admite peinados retirados de las sienes",
+        "La vida útil en uso diario continuo ronda las 4 a 6 semanas antes de apelmazarse"
+      ],
+      "analysis": "La colección Neesha (especialmente los cortes numerados 203 y 205) es un clásico de ventas en Amazon por su equilibrio entre impacto visual y coste contenido. A diferencia de las líneas anteriores, prescinde del frontal completo de oreja a oreja y concentra el encaje en una raya curva o recta de cinco pulgadas. Esto simplifica muchísimo la colocación si no quieres recortar tul alrededor de las patillas ni usar adhesivos. A cambio, los laterales están pensados para caer sueltos enmarcando la mandíbula. Es una compra inteligente para fines de semana, sesiones de fotos o para alternar con tu peluca principal.",
+      "queryES": "Outre Neesha 203 peluca sintetica",
+      "queryUS": "Outre Neesha 203 Soft Natural Wig"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué Outre supera a las pelucas sintéticas genéricas de Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Quien compra por primera vez una peluca sintética económica suele encontrarse con dos fallos delatores: un brillo reflectante propio de fibras de nailon baratas y una línea frontal recta con nudos gruesos. Outre corrige ambos defectos utilizando filamentos de modacrílico y poliéster mate tratados térmicamente, cuya textura microscópica dispersa la luz de forma similar a la cutícula humana.",
+        "Además, sus patrones de gorro están estandarizados para cabezas de entre 54 y 57 cm de perímetro, con elásticos traseros de calidad que no ceden tras diez usos. Mientras que muchas marcas sin nombre en Amazon reutilizan fotos robadas de modelos reales para enviar piezas de baja densidad, Outre mantiene consistencia de lote entre sus códigos de color (como DR2/Ginger Brown, DRFF Chocolate Swirl o S1B/30)."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar los códigos de color de Outre antes de pedir",
+      "level": 2,
+      "paragraphs": [
+        "El sistema de nomenclatura cromática de Outre puede resultar confuso si no conoces sus prefijos. Acertar con el código evita devoluciones y garantiza que las raíces oscuras integren el encaje con tu piel."
+      ],
+      "bullets": [
+        "DR (Dipped Roots / Dark Roots): indica raíz oscura natural (habitualmente tono 1B o 2) que se difumina hacia mechas más claras en medios y puntas.",
+        "DRFF (Dark Root Flamboyage Fusion): combina raíz oscura con reflejos balayage muy sutiles que enmarcan el rostro, ideal para evitar un bloque de color plano.",
+        "1B y 2: negro natural cálido (1B) y castaño muy oscuro (2); son los tonos que mejor disimulan los nudos del encaje sin maquillaje adicional.",
+        "S1B/30 o S4/27: la letra S señala sombreado suave en la raíz hacia cobrizos (30) o rubios miel (27)."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si dudas entre un tono sólido (por ejemplo 613 rubio platino) y una variante DR (como DR4/613), elige siempre la versión con raíz oscura: la transición disimula por completo la unión del tul sobre la frente."
+      }
+    },
+    {
+      "heading": "Durabilidad real según la longitud y textura elegida",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pelucas Outre envejecen al mismo ritmo. La fricción constante contra abrigos, bufandas y el respaldo de sillas es el enemigo número uno de la fibra sintética, provocando el encrespamiento de las puntas.",
+        "En cortes bob o melenas por encima de los hombros (10 a 14 pulgadas), una Melted Hairline o Airtied puede durar entre 4 y 6 meses de uso frecuente si se lava cada 10 o 12 puestas con agua fría. En cambio, en longitudes superiores a 22 pulgadas con textura lisa sedosa, el roce en la nuca empezará a formar micro-nudos a partir de la tercera semana. En largos extremos conviene optar por texturas Yaki (con ligera rugosidad natural) o llevar un spray desenredante siliconado específico para fibra."
+      ]
+    },
+    {
+      "heading": "Mantenimiento térmico seguro para recuperar las puntas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque Outre certifica sus fibras hasta 175–200 °C, trabajar cerca del límite superior acelera la rigidez del filamento. La temperatura óptima para devolver suavidad a unas puntas rozadas oscila entre 145 y 160 °C utilizando una plancha con control digital y pasando un peine fino justo delante de las placas.",
+        "Recuerda que la fibra sintética fija la forma al enfriarse, no al calentarse. Si quieres marcar ondas con tenacilla sobre una Outre lisa, enrolla el mechón, suéltalo en la palma de tu mano formando un bucle y sujétalo con una pinza metálica durante 20 segundos hasta que pierda todo el calor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para elegir tu Outre en Amazon",
+    "paragraphs": [
+      "Antes de añadir una serie de Outre al carrito, define cuántas horas seguidas la llevarás puesta y qué tipo de peinado prefieres. Si buscas comodidad absoluta para trabajar ocho horas en oficina o climas húmedos, invierte en la gama Airtied: su malla atada a mano evita el recalentamiento de la coronilla y reduce el peso total a menos de 170 gramos. Si priorizas cambiar la raya de lado o recoger la zona frontal con horquillas, la serie Perfect Hairline 13x6 te da el margen de encaje necesario sin costuras visibles.",
+      "Para un equilibrio seguro entre precio, facilidad de colocación sin pegamento y acabado natural de recién salida de peluquería, Melted Hairline sigue siendo la apuesta más fiable de la marca. Por último, revisa siempre que el vendedor en Amazon indique el nombre exacto de la colección y el código de color oficial en la ficha técnica, desconfiando de listados genéricos sin referencia de modelo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las pelucas Outre necesitan pegamento para mantenerse fijas?",
+      "answer": "Las series Melted Hairline, Perfect Hairline y Airtied incluyen banda elástica trasera pre-cosida y peinetas internas para llevarlas sin pegamento (glueless). Si tienes frente estrecha o hace viento fuerte, basta aplicar un spray ligero como Ebin o Got2b en las patillas para sellar los bordes en tres minutos."
+    },
+    {
+      "question": "¿Cuál es la diferencia real entre Outre Melted Hairline y Perfect Hairline?",
+      "answer": "Melted Hairline ofrece una zona de raya fija de 5 pulgadas y un nacimiento ultra-suave pensado para usar sin retoques, mientras que Perfect Hairline amplía el encaje a un frontal completo 13x6 pulgadas para cambiar la raya libremente e incluye forro Faux Scalp bajo la coronilla."
+    },
+    {
+      "question": "¿Se pueden teñir o matizar las pelucas Outre?",
+      "answer": "No admiten tintes oxidativos convencionales ni decoloración porque están fabricadas en fibra sintética no porosa. Si el encaje resulta demasiado claro para tu tono de piel, puedes matizarlo por el reverso con base de maquillaje líquida o polvos bronceadores mate."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo lavar una peluca Outre de uso diario?",
+      "answer": "Con uso diario, lávala cada 10 a 14 puestas en agua fría con un tapón de champú suave para fibra sintética, dejándola secar al aire sobre un soporte abierto. Evita frotar los largos y nunca uses secador con aire caliente directo sobre las raíces."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelucas-sinteticas-realistas",
+    "outre-melted-hairline-hd-lace-analisis",
+    "haircube-peluca-13x6-hd-lace-ombre-analisis",
+    "como-quitar-brillo-plastico-peluca-sintetica",
+    "como-lavar-peluca-sintetica-agua-fria-paso-a-paso"
+  ]
+}

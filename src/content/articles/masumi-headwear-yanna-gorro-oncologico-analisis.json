@@ -1,0 +1,217 @@
+{
+  "id": 134,
+  "slug": "masumi-headwear-yanna-gorro-oncologico-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pelucas-oncologicas-alopecia",
+  "title": "Masumi Headwear Yanna Gorro Oncológico de Bambú: Análisis",
+  "metaDescription": "Evaluamos el gorro oncológico de doble capa Masumi Yanna en Amazon: ausencia total de costuras interiores, elasticidad sin presión y lavado.",
+  "primaryKeyword": "masumi headwear gorro oncologico",
+  "secondaryKeywords": [
+    "masumi headwear gorro oncologico amazon",
+    "masumi headwear gorro oncologico opiniones",
+    "masumi headwear gorro oncologico calidad precio",
+    "masumi headwear yanna bamboo comprar"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en masumi headwear gorro oncologico con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Masumi Headwear Yanna Bamboo",
+    "Carebell Seamless Bamboo Cap",
+    "Christine Headwear Boho"
+  ],
+  "hairSpecBadge": {
+    "category": "Textil Oncológico Certificado",
+    "material": "95% Viscosa de Bambú / 5% Elastano",
+    "capBase": "Doble Capa Sin Costuras Interiores",
+    "idealProfile": "Quimioterapia, alopecia total y descanso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1347,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El gorro oncológico Masumi Headwear Yanna es una de las prendas más cómodas y seguras de Amazon para cuero cabelludo sensible tras quimioterapia o alopecia total. Confeccionado en doble capa de viscosa de bambú orgánica sin ninguna costura interior que roce la piel, aporta termorregulación natural (fresco en verano y cálido en invierno) y un volumen suave drapeado que estiliza el cráneo.",
+  "comparisonTable": {
+    "caption": "Masumi Headwear Yanna frente a otros gorros y turbantes oncológicos de bambú",
+    "headers": [
+      "Modelo",
+      "Composición textil",
+      "Costuras interiores",
+      "Diseño / Volumen",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Masumi Headwear Yanna Bamboo",
+        "95% Bambú / 5% Elastano",
+        "Cero (doble capa lisa)",
+        "Gorro beanie drapeado elegante",
+        "28 – 38 €/$"
+      ],
+      [
+        "Carebell Seamless Bamboo Cap",
+        "Bambú / Algodón orgánico",
+        "Cero (certificado Oeko-Tex)",
+        "Turbante ajustado básico",
+        "24 – 34 €/$"
+      ],
+      [
+        "Christine Headwear Boho",
+        "Bambú Caretech + cinta",
+        "Costuras ocultas suaves",
+        "Turbante con cinta estampada",
+        "38 – 52 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Masumi Headwear Yanna Bamboo Beanie Hat",
+      "badge": "Protagonista Confort Diario",
+      "bestFor": "Uso diario dentro y fuera de casa, dormir y piel hipersensible",
+      "priceRange": "28 – 38 €/$",
+      "keySpecs": [
+        "Tejido ultra suave de 95% viscosa de bambú y 5% elastano",
+        "Construcción de doble capa con interior 100% liso sin costuras",
+        "Pliegues suaves pre-cosidos en la parte superior para dar volumen natural",
+        "Talla única adaptable (54 a 59 cm) sin goma trasera opresiva"
+      ],
+      "pros": [
+        "No deja marcas rojas ni irrita la piel en proceso de caída capilar",
+        "Regula la temperatura evitando sudoración nocturna",
+        "Colocación en dos segundos sin necesidad de anudar pañuelos"
+      ],
+      "cons": [
+        "Estética más casual tipo beanie que un turbante de fiesta",
+        "Debe lavarse en programa delicado o a mano para no hacer bolitas"
+      ],
+      "analysis": "Masumi Headwear es una firma británica especializada exclusivamente en textiles para pérdida capilar médica, y el modelo Yanna es uno de sus diseños más equilibrados. Su gran virtud no está solo en la suavidad extrema de la viscosa de bambú —considerablemente más sedosa y transpirable que el algodón común—, sino en su patronaje de doble capa completamente libre de costuras internas. Cuando el cuero cabelludo está inflamado o sensible durante los ciclos de quimioterapia, cualquier hilván o etiqueta interior puede resultar insoportable al apoyar la cabeza en la almohada. El Yanna elimina ese problema y añade unos pliegues sutiles en la coronilla para que la cabeza no se vea plana ni hundida, ofreciendo un aspecto moderno y cuidado tanto para estar en casa como para salir a caminar.",
+      "queryES": "Masumi Headwear Yanna gorro oncologico bambu",
+      "queryUS": "Masumi Headwear Yanna bamboo chemo hat"
+    },
+    {
+      "name": "Carebell Seamless Bamboo Sleep & Day Cap",
+      "badge": "Alternativa Española Oeko-Tex",
+      "bestFor": "Descanso nocturno y base bajo pañuelos o sombreros",
+      "priceRange": "24 – 34 €/$",
+      "keySpecs": [
+        "Tejido certificado Oeko-Tex Standard 100 libre de sustancias nocivas",
+        "Interior sin costuras apto para pieles atópicas y oncológicas",
+        "Ajuste más ceñido al contorno craneal",
+        "Lavable a máquina en bolsa protectora hasta 30 °C"
+      ],
+      "pros": [
+        "Certificación textil sanitaria muy valorada en farmacias y hospitales",
+        "No se mueve mientras duermes",
+        "Ideal también como gorro base bajo sombreros de paja en verano"
+      ],
+      "cons": [
+        "Menos volumen superior que el modelo Yanna",
+        "Paleta de colores más sobria"
+      ],
+      "analysis": "Carebell ofrece una alternativa excelente fabricada bajo estándares europeos Oeko-Tex. Mientras el Masumi Yanna aporta un pequeño drapeado estético en la parte trasera que lo hace lucir como un gorro de calle elegante, el Carebell es más pegado y minimalista, destacando especialmente como gorro de descanso nocturno o como prenda interior transpirable debajo de otros complementos.",
+      "queryES": "Carebell gorro oncologico bambu sin costuras",
+      "queryUS": "Carebell seamless bamboo chemo cap"
+    },
+    {
+      "name": "Christine Headwear Boho Turban",
+      "badge": "Mejor Estética de Vestir",
+      "bestFor": "Salidas sociales y eventos donde buscas un turbante con volumen",
+      "priceRange": "38 – 52 €/$",
+      "keySpecs": [
+        "Bambú Caretech certificado con cinta desmontable estampada",
+        "Mayor volumen lateral que simula la forma de una melena recogida",
+        "Clasificación como producto sanitario clase I en Europa",
+        "Amplia variedad de estampados estacionales"
+      ],
+      "pros": [
+        "Estética muy vestida con múltiples formas de colocar la cinta",
+        "Aporta volumen favorecedor alrededor del rostro",
+        "Suavidad y transpirabilidad certificadas"
+      ],
+      "cons": [
+        "Precio notablemente más elevado que Masumi Yanna",
+        "La cinta añadida puede dar algo más de calor en pleno agosto"
+      ],
+      "analysis": "Si buscas alternar la comodidad sencilla del Masumi Yanna con una prenda más elaborada para comidas o eventos, Christine Headwear Boho es el complemento perfecto. Mantiene la base suave de bambú pero incorpora una banda estampada que rodea la frente y añade volumen lateral, sustituyendo por completo la necesidad de saber atar un pañuelo.",
+      "queryES": "Christine Headwear Boho turbante oncologico bambu",
+      "queryUS": "Christine Headwear Boho bamboo turban"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la viscosa de bambú supera al algodón en pieles sensibles",
+      "level": 2,
+      "paragraphs": [
+        "Durante un tratamiento de quimioterapia o en brotes de alopecia areata universal, el cuero cabelludo pierde su capa protectora natural de cabello y se vuelve extremadamente reactivo a los cambios de temperatura y al roce textil.",
+        "Aunque el algodón es natural, sus fibras son más cortas y rígidas tras varios lavados, y tienden a retener la humedad del sudor pegada a la piel. La viscosa de bambú utilizada por Masumi tiene fibras redondas y lisas que absorben la humedad un 40% más rápido y la evaporan hacia el exterior, manteniendo la cabeza seca, fresca en verano y templada en invierno."
+      ],
+      "callout": {
+        "label": "Propiedad antibacteriana natural",
+        "text": "El bambú conserva agentes naturales que reducen la proliferación de bacterias y malos olores, permitiendo espaciar los lavados con total higiene sin usar suavizantes químicos irritantes."
+      }
+    },
+    {
+      "heading": "Doble capa sin costuras: la importancia de revisar el interior",
+      "level": 2,
+      "paragraphs": [
+        "Muchos gorros convencionales vendidos como suaves en tiendas de moda tienen una costura gruesa en la coronilla y un remate elástico remallado en el borde de la frente. Sobre una cabeza sin pelo, esa costura marca un surco rojo en apenas treinta minutos.",
+        "El Masumi Yanna está confeccionado con dos capas completas de tejido de bambú unidas de forma que todas las costuras quedan escondidas en el espacio interno entre ambas telas. Si le das la vuelta al gorro, verás una superficie totalmente lisa, pensada incluso para dormir de lado sin notar pliegues."
+      ]
+    },
+    {
+      "heading": "Elasticidad sin presión y volumen drapeado favorecedor",
+      "level": 2,
+      "paragraphs": [
+        "El 5% de elastano integrado en el tejido permite que el gorro se adapte suavemente a cabezas de entre 54 y 59 cm sin necesidad de incorporar gomas elásticas apretadas en la nuca, que son las responsables habituales de los dolores de cabeza tensionales.",
+        "Además, los pliegues traseros preformados evitan que el gorro quede pegado como un gorro de natación, aportando una caída sutil en la nuca que suaviza el perfil del rostro."
+      ]
+    },
+    {
+      "heading": "Instrucciones de lavado para conservar la suavidad del bambú",
+      "level": 2,
+      "paragraphs": [
+        "Las fibras de viscosa de bambú son delicadas cuando están mojadas. Para que tu Masumi Yanna conserve su tacto sedoso durante todo el tratamiento, lávalo a mano en agua fría o templada (máximo 30 °C) con un detergente neutro hipoalergénico, o en lavadora dentro de una bolsa de malla para ropa delicada.",
+        "Prescinde por completo de suavizantes perfumados —que pueden irritar la piel sensible y taponar la transpiración del bambú— y no uses secadora. Déjalo secar extendido sobre una toalla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuántos gorros oncológicos conviene tener y cómo combinar el Masumi Yanna",
+    "paragraphs": [
+      "Lo más práctico al iniciar un tratamiento es contar con al menos tres piezas en rotación: una exclusiva para dormir (limpia y sin costuras como el Masumi Yanna en tono neutro), otra de repuesto mientras la primera se seca, y un modelo más vestido o una peluca transpirable para salidas sociales.",
+      "El Masumi Yanna destaca precisamente por esa versatilidad: en tonos lisos como negro, azul marino o gris perla puedes usarlo como gorro de descanso nocturno, como base discreta para recados rápidos e incluso combinarlo con unos pendientes llamativos y un pañuelo ligero alrededor del cuello para un look urbano muy cuidado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El gorro Masumi Yanna se resbala si no tengo nada de pelo?",
+      "answer": "No. Al estar confeccionado en viscosa de bambú con un 5% de elastano y tener un corte ergonómico envolvente, se sujeta suavemente alrededor de la frente y la nuca sin resbalarse ni apretar."
+    },
+    {
+      "question": "¿Sirve para dormir con él puesto durante toda la noche?",
+      "answer": "Sí, es uno de sus mejores usos. Al no tener costuras interiores ni nudos traseros, resulta comodísimo sobre la almohada y evita que pases frío en la cabeza por la noche."
+    },
+    {
+      "question": "¿Da demasiado calor en verano por tener doble capa?",
+      "answer": "Aunque tiene doble capa, ambas son telas finas de bambú termorregulador muy transpirables. En interiores con aire acondicionado o tardes templadas es perfecto; para olas de calor extremo al sol directo, conviene añadir un sombrero de ala ancha encima."
+    },
+    {
+      "question": "¿Qué talla debo pedir en el Masumi Yanna?",
+      "answer": "Viene en talla única elástica diseñada para cubrir con holgura desde tallas pequeñas (54 cm) hasta grandes (59 cm) sin generar presión en las sienes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelucas-oncologicas-comodas-indetectables",
+    "christine-headwear-lotus-turbante-bambu-analisis",
+    "cuando-empieza-caida-cabello-quimioterapia-cortar-antes",
+    "como-elegir-peluca-antes-quimioterapia-referencia-color-corte",
+    "caracteristicas-verdadera-peluca-oncologica-confort"
+  ]
+}

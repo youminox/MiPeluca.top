@@ -10,6 +10,7 @@ import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelWigScrollFilm from "@/components/home/RavelWigScrollFilm";
 import RavelWigSolutionsSection from "@/components/home/RavelWigSolutionsSection";
 import WigRecommender from "@/components/WigRecommender";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -35,7 +36,7 @@ const HOME_FAQS = [
   },
   {
     q: "¿Qué conviene más para uso diario: cabello natural Remy o fibra sintética termorresistente?",
-    a: "El cabello humano 100% Remy ofrece el movimiento más natural, permite teñir y usar calor frecuente y dura 12 a 24 meses con buen cuidado, aunque requiere peinado tras cada lavado. Las fibras sintéticas HD modernas (como Outre Melted Hairline o Haircube) cuestan menos de 60 €/USD, mantienen el peinado tras lavarse en agua fría y son ideales si buscas rapidez.",
+    a: "El cabello humano 100% Remy ofrece el movimiento más natural, permite teñir y usar calor frecuente y dura 12 a 24 meses con buen cuidado, aunque requiere peinado tras cada lavado. Las fibras sintéticas HD modernas (como Outre Melted Hairline o Haircube) resultan muy asequibles, mantienen el peinado tras lavarse en agua fría y son ideales si buscas rapidez.",
   },
   {
     q: "¿Qué es una peluca Glueless Wear & Go y por qué es tendencia?",
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Hair & Wig Recommender (Head Size, Face Shape, Color, Length, Material & Budget) */}
       <WigRecommender publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon ES Showcase (Strict Hybrid Mode: 4 Star Products from MiPeluca.top Catalog) */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
@@ -236,7 +240,7 @@ export default function HomePage() {
                   <th className="px-5 py-4 font-mono text-xs uppercase">Realismo</th>
                   <th className="px-5 py-4 font-mono text-xs uppercase">Calor / Tinte</th>
                   <th className="px-5 py-4 font-mono text-xs uppercase">Vida Útil</th>
-                  <th className="px-5 py-4 font-mono text-xs uppercase">Presupuesto Amazon</th>
+                  <th className="px-5 py-4 font-mono text-xs uppercase">Sujeción Habitual</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#100d0c]/10">
@@ -245,28 +249,28 @@ export default function HomePage() {
                   <td className="px-5 py-4">Máximo (tacto y movimiento propio)</td>
                   <td className="px-5 py-4">Sí, plancha, rizador y tinte</td>
                   <td className="px-5 py-4">12 – 24 meses</td>
-                  <td className="px-5 py-4 font-mono">120 – 320 €/$</td>
+                  <td className="px-5 py-4">Glueless elástica o melting spray</td>
                 </tr>
                 <tr className="hover:bg-[#faf5f2]">
                   <td className="px-5 py-4 font-black">Fibra Sintética Termorresistente HD</td>
                   <td className="px-5 py-4">Alto (acabado mate moderno)</td>
                   <td className="px-5 py-4">Calor suave ≤150°C · No teñible</td>
                   <td className="px-5 py-4">4 – 8 meses</td>
-                  <td className="px-5 py-4 font-mono">30 – 75 €/$</td>
+                  <td className="px-5 py-4">Peinetas internas + Wig Grip</td>
                 </tr>
                 <tr className="hover:bg-[#faf5f2]">
                   <td className="px-5 py-4 font-black">Topper Base de Seda / Monofilamento</td>
                   <td className="px-5 py-4">Indetectable en raya y coronilla</td>
                   <td className="px-5 py-4">Sí en 100% pelo humano Remy</td>
                   <td className="px-5 py-4">10 – 18 meses</td>
-                  <td className="px-5 py-4 font-mono">65 – 240 €/$</td>
+                  <td className="px-5 py-4">Clips con silicona antideslizante</td>
                 </tr>
                 <tr className="hover:bg-[#faf5f2]">
                   <td className="px-5 py-4 font-black">Prótesis Masculina Skin PU / Lace</td>
                   <td className="px-5 py-4">Frontal invisible (V-Loop / Bleached)</td>
                   <td className="px-5 py-4">Estilizado diario natural</td>
                   <td className="px-5 py-4">3 – 6 meses (0.03–0.08mm)</td>
-                  <td className="px-5 py-4 font-mono">115 – 220 €/$</td>
+                  <td className="px-5 py-4">Adhesivo Ghost Bond / Walker Tape</td>
                 </tr>
               </tbody>
             </table>

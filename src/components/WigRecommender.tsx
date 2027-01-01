@@ -247,10 +247,10 @@ export default function WigRecommender({
                   aria-label="Seleccionar presupuesto"
                   className="mt-2 w-full rounded-xl border border-[#100d0c]/15 bg-white px-3.5 py-2.5 text-sm font-bold text-[#100d0c]"
                 >
-                  <option value="budget">Económico (&lt; 45 €/USD)</option>
-                  <option value="balanced">Equilibrado (45 – 120 €/USD)</option>
-                  <option value="midhigh">Gama Media-Alta (120 – 260 €/USD)</option>
-                  <option value="premium">Premium (&gt; 260 €/USD)</option>
+                  <option value="budget">Gama Entrada / Económica</option>
+                  <option value="balanced">Gama Equilibrada</option>
+                  <option value="midhigh">Gama Media-Alta</option>
+                  <option value="premium">Gama Premium / Profesional</option>
                 </select>
               </div>
             </div>
@@ -268,7 +268,7 @@ export default function WigRecommender({
                   <p className="font-mono text-xs text-[#ece0d8]/70">{result.capSizeInches}</p>
                 </div>
                 <span className="rounded-full bg-white/10 px-3.5 py-1.5 font-mono text-xs font-bold text-white">
-                  {result.estimatedRange}
+                  Selección Amazon ES / US
                 </span>
               </div>
 
@@ -313,7 +313,7 @@ export default function WigRecommender({
                   >
                     <div className="space-y-1">
                       <span className="font-mono text-[10px] font-bold uppercase text-[#ece0d8]/65">
-                        {item.role} · {item.priceRange}
+                        {item.role}
                       </span>
                       <p className="text-sm font-black text-white">{item.name}</p>
                       <p className="text-xs text-[#ece0d8]/75">{item.why}</p>

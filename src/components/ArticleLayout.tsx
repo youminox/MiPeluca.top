@@ -1,8 +1,32 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/site";
-import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
+import {
+  SUBTYPE_LABELS,
+  type ArticleCardDTO,
+  type ArticleData,
+  type ArticleTable,
+} from "@/lib/types";
+
+const STATIC_PRICE_HEADER_RE =
+  /precio|presupuesto|coste|rango\s+de\s+precio|€|\$|usd|eur/i;
+
+function sanitizeComparisonTable(table?: ArticleTable): ArticleTable | null {
+  if (!table || !Array.isArray(table.headers) || !Array.isArray(table.rows) || table.rows.length === 0) {
+    return null;
+  }
+  const keepIndices = table.headers
+    .map((h, idx) => (STATIC_PRICE_HEADER_RE.test(String(h || "")) ? -1 : idx))
+    .filter((idx) => idx >= 0);
+
+  if (keepIndices.length === 0) return null;
+  return {
+    caption: table.caption,
+    headers: keepIndices.map((idx) => table.headers[idx]),
+    rows: table.rows.map((row) => keepIndices.map((idx) => row[idx] ?? "")),
+  };
+}
 
 function slugifyId(text: string, idx: number): string {
   const base = text
@@ -29,8 +53,10 @@ export default function ArticleLayout({
     article.type === "transactional" && article.requiresImage && article.image
   );
 
+  const cleanComparisonTable = sanitizeComparisonTable(article.comparisonTable);
+
   const tocItems: { id: string; label: string }[] = [];
-  if (article.comparisonTable?.rows?.length) {
+  if (cleanComparisonTable?.rows?.length) {
     tocItems.push({ id: "tabla-comparativa", label: "Tabla comparativa rápida" });
   }
   if (article.products && article.products.length > 0) {
@@ -334,16 +360,16 @@ export default function ArticleLayout({
             </nav>
           )}
 
-          {article.comparisonTable && article.comparisonTable.rows.length > 0 && (
+          {cleanComparisonTable && cleanComparisonTable.rows.length > 0 && (
             <section id="tabla-comparativa" className="mt-10 scroll-mt-24">
               <h2 className="text-2xl font-black tracking-tight text-[#100d0c] sm:text-3xl">
-                {article.comparisonTable.caption || "Tabla comparativa rápida"}
+                {cleanComparisonTable.caption || "Tabla comparativa rápida"}
               </h2>
               <div className="mt-4 overflow-x-auto rounded-2xl border border-[#100d0c]/15 bg-white shadow-sm">
                 <table className="w-full min-w-[600px] border-collapse text-left text-sm">
                   <thead>
                     <tr className="bg-[#100d0c] text-[#ece0d8]">
-                      {article.comparisonTable.headers.map((h, i) => (
+                      {cleanComparisonTable.headers.map((h, i) => (
                         <th key={i} className="px-4 py-3.5 font-mono text-xs uppercase tracking-wide">
                           {h}
                         </th>
@@ -351,7 +377,7 @@ export default function ArticleLayout({
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-[#100d0c]/10">
-                    {article.comparisonTable.rows.map((row, rIdx) => (
+                    {cleanComparisonTable.rows.map((row, rIdx) => (
                       <tr key={rIdx} className="hover:bg-[#faf5f2]">
                         {row.map((cell, cIdx) => (
                           <td
@@ -372,22 +398,11 @@ export default function ArticleLayout({
           )}
 
           {article.products && article.products.length > 0 && (
-            <section id="modelos-analizados" className="mt-12 scroll-mt-24 space-y-5">
-              <h2 className="text-2xl font-black tracking-tight text-[#100d0c] sm:text-3xl">
-                {article.type === "transactional"
-                  ? article.transactionalSubtype === "single-product"
-                    ? "Ficha del modelo y alternativas reales en Amazon"
-                    : article.transactionalSubtype === "vs-comparison"
-                      ? "Modelos enfrentados en detalle"
-                      : "Análisis individual de los mejores productos en Amazon"
-                  : "Producto recomendado en Amazon para aplicar esta guía"}
-              </h2>
-              <div className="space-y-5">
-                {article.products.map((prod, idx) => (
-                  <AmazonProductCard key={`${prod.name}-${idx}`} product={prod} index={idx} />
-                ))}
-              </div>
-            </section>
+            <AmazonLiveComparisonBlock
+              products={article.products}
+              articleType={article.type}
+              transactionalSubtype={article.transactionalSubtype}
+            />
           )}
 
           <div className="mt-12 space-y-10">
@@ -433,37 +448,41 @@ export default function ArticleLayout({
                     </aside>
                   )}
 
-                  {sec.table && sec.table.rows.length > 0 && (
-                    <div className="overflow-x-auto rounded-2xl border border-[#100d0c]/15 bg-white">
-                      <table className="w-full min-w-[520px] border-collapse text-left text-sm">
-                        <thead>
-                          <tr className="bg-[#100d0c] text-[#ece0d8]">
-                            {sec.table.headers.map((h, hIdx) => (
-                              <th key={hIdx} className="px-4 py-3 font-mono text-xs uppercase">
-                                {h}
-                              </th>
-                            ))}
-                          </tr>
-                        </thead>
-                        <tbody className="divide-y divide-[#100d0c]/10">
-                          {sec.table.rows.map((row, rIdx) => (
-                            <tr key={rIdx} className="hover:bg-[#faf5f2]">
-                              {row.map((cell, cIdx) => (
-                                <td
-                                  key={cIdx}
-                                  className={`px-4 py-3 ${
-                                    cIdx === 0 ? "font-bold text-[#100d0c]" : "text-[#100d0c]/85"
-                                  }`}
-                                >
-                                  {cell}
-                                </td>
+                  {(() => {
+                    const cleanSecTable = sanitizeComparisonTable(sec.table);
+                    if (!cleanSecTable) return null;
+                    return (
+                      <div className="overflow-x-auto rounded-2xl border border-[#100d0c]/15 bg-white">
+                        <table className="w-full min-w-[520px] border-collapse text-left text-sm">
+                          <thead>
+                            <tr className="bg-[#100d0c] text-[#ece0d8]">
+                              {cleanSecTable.headers.map((h, hIdx) => (
+                                <th key={hIdx} className="px-4 py-3 font-mono text-xs uppercase">
+                                  {h}
+                                </th>
                               ))}
                             </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  )}
+                          </thead>
+                          <tbody className="divide-y divide-[#100d0c]/10">
+                            {cleanSecTable.rows.map((row, rIdx) => (
+                              <tr key={rIdx} className="hover:bg-[#faf5f2]">
+                                {row.map((cell, cIdx) => (
+                                  <td
+                                    key={cIdx}
+                                    className={`px-4 py-3 ${
+                                      cIdx === 0 ? "font-bold text-[#100d0c]" : "text-[#100d0c]/85"
+                                    }`}
+                                  >
+                                    {cell}
+                                  </td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    );
+                  })()}
                 </section>
               );
             })}
